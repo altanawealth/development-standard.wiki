@@ -1,0 +1,1 @@
+Code standard (no space, pep8 python)
