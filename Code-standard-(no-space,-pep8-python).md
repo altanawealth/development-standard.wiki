@@ -1,3 +1,4 @@
 Code standard
 
-Some quick code standard : no space, pep8 python)
+* PEP8 Python Code Style Guide : [PEP8](https://www.python.org/dev/peps/pep-0008/)
+* Do not use space for file and folder name, it will work but cause issue with bash scripts, deploy...
