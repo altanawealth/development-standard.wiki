@@ -2,7 +2,8 @@ All the keys, secrets, password...should not be hardcoded in the code or in a lo
 
 Below some Python code to load secrets from Parameter store.
 
-`import os
+`
+import os
 import json
 import requests
 import boto3
