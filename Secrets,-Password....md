@@ -65,4 +65,5 @@ def get_secret(param_name):
 try:
     RECAPTCHA_SITE_KEY = get_secret('RECAPTCHA_SITE_KEY')
 except BaseException:
-    RECAPTCHA_SITE_KEY = ""`
+    RECAPTCHA_SITE_KEY = ""
+`
