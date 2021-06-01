@@ -4,7 +4,7 @@ This wiki describe all the standards and tools that developers at Altana Wealth 
 
 * [Dev Env : VirtualEnv, Pip, requirements.txt...](https://github.com/altanawealth/development-standard/wiki/Development-Environment)
 * [Code Style Guide](https://github.com/altanawealth/development-standard/wiki/Code-Style-Guide)
-* Github branching model, release branch
+* [Github Branching Model](https://github.com/altanawealth/development-standard/wiki/Github-branching-model,-release-branch)
 * Deploy CodePipeline
 * Start / Stop Scripts
 * Secrets stored in Parameter Store
