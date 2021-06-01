@@ -29,10 +29,10 @@ except BaseException:
 
 def get_secret(param_name):
     """
-    This function reads a secure parameter from AWS' SSM service.
+    This function reads a secure parameter from AWS SSM service.
     The request must be passed a valid parameter name, as well as
     temporary credentials which can be used to access the parameter.
-    The parameter's value is returned.
+    The parameter s value is returned.
     In Local it reads the secret from local.json file
     """
     if DEBUG:
