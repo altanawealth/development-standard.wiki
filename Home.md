@@ -2,7 +2,7 @@
 
 This wiki describe all the standards and tools that developers at Altana Wealth needs to be aware of:
 
-* Dev Env : Virtual Env , Pip, requirements.txt
+* [Dev Env : VirtualEnv, Pip, requirements.txt...](https://github.com/altanawealth/development-standard/wiki/Development-Environment)
 * Code standard (no space, pep8 python)
 * Github branching model, release branch
 * Deploy CodePipeline
