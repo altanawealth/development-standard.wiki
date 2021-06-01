@@ -6,6 +6,6 @@ This wiki describe all the standards and tools that developers at Altana Wealth 
 * [Code Style Guide](https://github.com/altanawealth/development-standard/wiki/Code-Style-Guide)
 * [Github Branching Model](https://github.com/altanawealth/development-standard/wiki/Github-branching-model)
 * [Deploy](https://github.com/altanawealth/development-standard/wiki/Deploying)
-* Start / Stop Scripts
+* [Start / Stop Bash script](https://github.com/altanawealth/development-standard/wiki/Start---Stop-Scripts)
 * [Secrets, Password...](https://github.com/altanawealth/development-standard/wiki/Secrets,-Password...)
 * [Logs](https://github.com/altanawealth/development-standard/wiki/Logs)
