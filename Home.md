@@ -8,4 +8,4 @@ This wiki describe all the standards and tools that developers at Altana Wealth 
 * [Deploy](https://github.com/altanawealth/development-standard/wiki/Deploying)
 * Start / Stop Scripts
 * [Secrets, Password...](https://github.com/altanawealth/development-standard/wiki/Secrets,-Password...)
-* Logs in CloudWatch
+* [Logs](https://github.com/altanawealth/development-standard/wiki/Logs)
