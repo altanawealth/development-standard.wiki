@@ -7,5 +7,5 @@ This wiki describe all the standards and tools that developers at Altana Wealth 
 * [Github Branching Model](https://github.com/altanawealth/development-standard/wiki/Github-branching-model)
 * Deploy CodePipeline
 * Start / Stop Scripts
-* Secrets stored in Parameter Store
+* [Secrets, Password...](https://github.com/altanawealth/development-standard/wiki/Secrets,-Password...)
 * Logs in CloudWatch
